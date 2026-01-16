@@ -4,7 +4,7 @@ This project implements an Extract, Transform, Load (ETL) pipeline to process ca
 
 ## Project Structure
 
-The main script `etl_script.py` (or the provided Colab notebook cells) contains the following layers:
+The main script `etl_code.py` (or the provided Colab notebook cells) contains the following layers:
 
 1.  **Extraction Layer**: Functions to read data from different source file formats.
     *   `extract_from_csv(file_to_process)`: Extracts data from a CSV file.
@@ -28,7 +28,7 @@ The main script `etl_script.py` (or the provided Colab notebook cells) contains 
 
 ## How to Run
 
-1.  **Ensure Input Files**: Place your CSV, JSON, and XML car data files in the same directory as this script/notebook.
+1.  **Ensure Input Files**: Place your CSV, JSON, and XML car data files in the same directory as this script.
 2.  **Execute the Script**: Run the code cells in the notebook sequentially.
     *   The `ETL Job Started` message will be logged.
     *   Data will be extracted from all recognized input files.
@@ -41,4 +41,12 @@ The main script `etl_script.py` (or the provided Colab notebook cells) contains 
 Upon successful execution, two main output files will be generated:
 
 *   `transformed_data.csv`: Contains the aggregated and cleaned car data.
+
 *   `log_file.txt`: Provides a timestamped record of the ETL process execution.
+
+
+## To Run The Script
+* unzip the datasource.zip
+
+* used this script in you terminal
+* unzip datasource.zip
